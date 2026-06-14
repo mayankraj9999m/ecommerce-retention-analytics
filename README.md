@@ -135,6 +135,10 @@ All figures are available in the `visualizations/` folder.
 
 ```text
 ecommerce-retention-analytics/
+├── dashboard/
+│   ├── index.html
+│   ├── script.js
+│   └── styles.css
 ├── churn_analysis.py
 ├── data_cleaning.py
 ├── ecommerce_customer_churn_dataset.xlsx
@@ -179,6 +183,10 @@ python data_cleaning.py
 ```bash
 python churn_analysis.py
 ```
+
+### Step 3: Open the Web Dashboard
+
+Open `dashboard/index.html` in your browser to view the project as a webpage.
 
 Generated outputs:
 
